@@ -12,7 +12,7 @@ _This is very important, even though your game may run fine in a console it can 
 
 3. Insert the cartridge into the cartridge slot on the Joey Jr
 
-4. Set voltage jumper 3.3v for GBA and 5v for GB/C
+4. Set voltage jumper 3.3v for GBA and any bootleg cart and 5v for GB/C
 
 5. Plug the USB Type B plug into the Joey
 
