@@ -18,10 +18,15 @@ _This is very important, even though your game may run fine in a console it can 
 7. The Joey Jr will appear as a USB drive with a number of files, similar to the below.
 
 Directory structure:
+
 DEBUG.TXT
+
 FIRMWARE.JR (hidden)
+
 FLASHTBL.RAW
+
 MODE.TXT
+
 ROMLIST.RAW
 
 And depending on the type of cart a ROM.xxx (either GBA or GBC), a .SAV file (one or possibly all types of save files if the cartridge is not in the ROMLIST), and possibly an .RTC file if the cart has that functionality
