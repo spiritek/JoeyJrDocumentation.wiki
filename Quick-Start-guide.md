@@ -3,7 +3,7 @@ You can get a Joey Jr from https://bennvenn.myshopify.com/collections/game-cart-
 
 The most recent firmware is also available on this page
 
-**This guide is completely unofficial and I am in no way associated with the manufacturer**
+**This guide is completely unofficial and I am in no way associated with the manufacturer, all information is presented as is and is for information only**
 
 ## Usage
 1. **Clean the connectors on your cart**
