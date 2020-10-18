@@ -2,6 +2,9 @@
 You can get a Joey Jr from https://bennvenn.myshopify.com/collections/game-cart-to-pc-interface/products/usb-gb-c-cart-dumper-the-joey-jr
 
 The most recent firmware is also available on this page
+
+**This guide is completely unofficial and I am in no way associated with the manufacturer**
+
 ## Usage
 1. **Clean the connectors on your cart**
 Use a pencil eraser to run back and forth over the connecter to clean, or use isopropyl alcohol and a cotton swab, or both.
