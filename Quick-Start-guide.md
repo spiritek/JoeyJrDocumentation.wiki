@@ -19,7 +19,7 @@ _This is very important, even though your game may run fine in a console it can 
 
 Directory structure:
 
-[DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT)
+[DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT)
 
 FIRMWARE.JR (hidden)
 
