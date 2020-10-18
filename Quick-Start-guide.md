@@ -1,0 +1,43 @@
+# Some quick Joey Jr documentation
+You can get a Joey Jr from https://bennvenn.myshopify.com/collections/game-cart-to-pc-interface/products/usb-gb-c-cart-dumper-the-joey-jr
+
+The most recent firmware is also available on this page
+## Usage
+1. **Clean the connectors on your cart**
+Use a pencil eraser to run back and forth over the connecter to clean, or use isopropyl alcohol and a cotton swab, or both.
+_This is very important, even though your game may run fine in a console it can still cause issues in the Joey Jr, and it is easier to clean the connector on the cart instead of 32 pins on the cartridge slot._
+
+3. Insert the cartridge into the cartridge slot on the Joey Jr
+
+4. Set voltage jumper 3.3v for GBA and 5v for GB/C
+
+5. Plug the USB Type B plug into the Joey
+
+6. Plug the other end into your computer
+
+7. The Joey Jr will appear as a USB drive with a number of files, similar to the below.
+
+Directory structure:
+DEBUG.TXT
+FIRMWARE.JR (hidden)
+FLASHTBL.RAW
+MODE.TXT
+ROMLIST.RAW
+
+And depending on the type of cart a ROM.xxx (either GBA or GBC), a .SAV file (one or possibly all types of save files if the cartridge is not in the ROMLIST), and possibly an .RTC file if the cart has that functionality
+
+NOTE: For Gameboy Camera you will have to set the mode to GBC in the MODE.TXT file (Just have the text GBC in the file)
+
+8. Copy the ROM.xxx, and save file, and rtc file (if applicable) to your PC, play in emulator, copy to a blank flash cart, or whatever you want
+
+
+
+## Upgrading firmware
+1. Download latest archive from the bottom of the store page [here](https://bennvenn.myshopify.com/collections/game-cart-to-pc-interface/products/usb-gb-c-cart-dumper-the-joey-jr) - _at the time of writing that is V2_01_08_
+2. Extract to a directory on your local machine
+3. Copy the files into the root directory of the Joey Jr
+The Joey Jr will disconnect and reconnect, if it doesn't reconnect after around 30 seconds disconnect and reconnect manually
+
+
+
+
