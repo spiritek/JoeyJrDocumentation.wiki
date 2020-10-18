@@ -19,13 +19,13 @@ _This is very important, even though your game may run fine in a console it can 
 
 Directory structure:
 
-[DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT)
+[DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT)
 
 FIRMWARE.JR (hidden)
 
 FLASHTBL.RAW
 
-MODE.TXT
+[MODE.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT)
 
 ROMLIST.RAW
 
