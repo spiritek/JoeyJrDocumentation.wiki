@@ -36,8 +36,13 @@ And depending on the type of cart a ROM.xxx (either GBA or GBC), a .SAV file (on
 
 NOTE: For Gameboy Camera you will have to set the mode to GBC in the MODE.TXT file (Just have the text GBC in the file)
 
-8. Copy the ROM.xxx, and save file, and rtc file (if applicable) to your PC, play in emulator, copy to a blank flash cart, or whatever you want
+### Cartridge dumping
 
+Copy the ROM.xxx, and save file, and rtc file (if applicable) to your PC, play in emulator, copy to a blank flash cart, or whatever you want
+
+### Flashing
+
+**Overwrite** ROM.xxx with your new ROM. You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT) if your flash cart is compatible. It'll say flash detected, or not
 
 
 ## Upgrading firmware
