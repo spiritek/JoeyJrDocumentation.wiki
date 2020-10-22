@@ -41,7 +41,7 @@ Copy the *.GBA/GBC (ROM file will be named based on the header of the cart inser
 
 ### Flashing
 
-**Overwrite** *.GBA/GBC file with your new ROM. You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT) if your flash cart is compatible. It'll say flash detected, or not
+Copy any valid *.GBA/GBC ROM file and the Joey Jr will flash correctly. You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT) if your flash cart is compatible. It'll say flash detected, or not
 
 
 ## Upgrading firmware
