@@ -1,4 +1,3 @@
-# Some quick Joey Jr documentation
 You can get a Joey Jr from https://bennvenn.myshopify.com/collections/game-cart-to-pc-interface/products/usb-gb-c-cart-dumper-the-joey-jr
 
 The most recent firmware is also available on this page
