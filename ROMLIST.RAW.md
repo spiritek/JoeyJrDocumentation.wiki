@@ -2,7 +2,7 @@ File is in HEX, use a hex editor such as [HxD](https://mh-nexus.de/en/hxd/) to e
 
 Set "Bytes per row" to 6
 
-First four bytes are the code off the cart (e.g. AGB-AXVP-AUS)
+First four bytes are the code off the cart (e.g. **AXVP** for AGB-**AXVP**-AUS)
 
 Next byte is save type as per below Save Type table
 
