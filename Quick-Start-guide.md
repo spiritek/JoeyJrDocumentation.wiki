@@ -26,23 +26,23 @@ Directory structure:
 
 FIRMWARE.JR (hidden)
 
-FLASHTBL.RAW
+_FLASHTBL.RAW_ - Not present after firmware V2_02_00
 
 [MODE.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT)
 
 ROMLIST.RAW
 
-And depending on the type of cart a ROM.xxx (either GBA or GBC), a .SAV file (one or possibly all types of save files if the cartridge is not in the ROMLIST), and possibly an .RTC file if the cart has that functionality
+And depending on the type of cart a *.GBA or GBC, a .SAV file (one or possibly all types of save files if the cartridge is not in the ROMLIST), and possibly an .RTC file if the cart has that functionality
 
-NOTE: For Gameboy Camera you will have to set the mode to GBC in the [MODE.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT) file (Just have the text GBC in the file) or after firmware V2_02_01 putting CAM into the [MODE.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT) will dump the camera images to the root of the Joey Jr
+NOTE: For Gameboy Camera you will have to set the mode to GBC in the [MODE.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT) file (Just have the text GBC in the first line of the file) or after firmware V2_02_01 putting CAM into the [MODE.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT) will dump the camera images to the root of the Joey Jr as bitmaps (.bmp)
 
 ### Cartridge dumping
 
-Copy the ROM.xxx, and save file, and rtc file (if applicable) to your PC, play in emulator, copy to a blank flash cart, or whatever you want
+Copy the *.GBA/GBC (ROM file will be named based on the header of the cart inserted), and save file, and rtc file (if applicable) to your PC, play in emulator, copy to a blank flash cart, or whatever you want
 
 ### Flashing
 
-**Overwrite** ROM.xxx with your new ROM. You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT) if your flash cart is compatible. It'll say flash detected, or not
+**Overwrite** *.GBA/GBC file with your new ROM. You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT) if your flash cart is compatible. It'll say flash detected, or not
 
 
 ## Upgrading firmware
@@ -55,7 +55,7 @@ If upgrading from a firmware below **V2_02_00** but greater than or on **V2_01_0
 **IMPORTANT NOTE:** From the store page
 > Only update your Ver1 Joey Jr on a WINXP/7 USB2.0 machine (Real or VM) - Other machines will work but run the risk of bricking and your joey will need to be returned for reflashing - or you can manually reflash with a STLINK programmer) There is no risk of bricking from V2 firmware onwards., then you will be able to update to any newer version.
 
-1. Download latest archive from the bottom of the store page [here](https://bennvenn.myshopify.com/collections/game-cart-to-pc-interface/products/usb-gb-c-cart-dumper-the-joey-jr) - _at the time of writing that is V2_02_01_
+1. Download latest archive from the bottom of the store page [here](https://bennvenn.myshopify.com/collections/game-cart-to-pc-interface/products/usb-gb-c-cart-dumper-the-joey-jr) - _at the time of writing that is V2_02_02_
 2. Extract to a directory on your local machine
 3. Copy the files into the root directory of the Joey Jr
 The Joey Jr will disconnect and reconnect, if it doesn't reconnect after around 30 seconds disconnect and reconnect manually
