@@ -1,9 +1,13 @@
 File is in HEX, use a hex editor such as [HxD](https://mh-nexus.de/en/hxd/) to edit
 
 Set "Bytes per row" to 6
+
 First four bytes are the code off the cart (e.g. AGB-AXVP-AUS)
+
 Next byte is save type as per below Save Type table
+
 and the last byte is the file size as per below Rom Size table
+
 ### Save Type
 | Save Type | Hex  |
 | :-------- | :--: |
