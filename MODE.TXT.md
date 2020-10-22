@@ -1,5 +1,5 @@
 # MODE.TXT
-Support the following commands in the first line of the file
+Support the following commands in the first line of the file, saving this file will trigger the Joey Jr to reconnect.
 
     AUTO - Auto detects the type of cart
     GBA - Manually set cart type to GBA
