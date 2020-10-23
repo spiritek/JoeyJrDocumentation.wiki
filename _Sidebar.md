@@ -1,9 +1,12 @@
-Start here
+### Start here
 
 [Quick Start Guide](https://github.com/spiritek/JoeyJrDocumentation/wiki/Quick-Start-guide)
 
 
-More detail
+***
+
+
+### More detail
 
 [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT)
 
