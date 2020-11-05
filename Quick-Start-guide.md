@@ -5,7 +5,9 @@ The most recent firmware is also available on this page
 **This guide is completely unofficial and I am in no way associated with the manufacturer, all information is presented as is and is for information only**
 
 ## Usage
-1. **Clean the connectors on your cart**
+1. Make sure you are on the latest [firmware](#upgrading-firmware)
+
+2. **Clean the connectors on your cart**
 Use a pencil eraser to run back and forth over the connecter to clean, or use isopropyl alcohol and a cotton swab, or both.
 _This is very important, even though your game may run fine in a console it can still cause issues in the Joey Jr, and it is easier to clean the connector on the cart instead of 32 pins on the cartridge slot._
 
@@ -47,8 +49,7 @@ Usually games that use batteries to hold the save will need to be patched to wor
 
 You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT) if your flash cart is compatible. It'll say flash detected, or not
 
-
-## Upgrading firmware
+## Upgrading firmware 
 **NOTE:** 
 
 If upgrading the firmware from **1.X** you will need to use the **V2_01_04** first
