@@ -41,7 +41,11 @@ Copy the *.GBA/GBC (ROM file will be named based on the header of the cart inser
 
 ### Flashing
 
-Copy any valid *.GBA/GBC ROM file and the Joey Jr will flash correctly. You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT) if your flash cart is compatible. It'll say flash detected, or not
+Copy any valid *.GBA/GBC ROM file and the Joey Jr will flash correctly, make sure that the ROM file you are copying is compatible with the writeable cart you are using.
+
+Usually games that use batteries to hold the save will need to be patched to work with most flash carts.
+
+You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/DEBUG.TXT) if your flash cart is compatible. It'll say flash detected, or not
 
 
 ## Upgrading firmware
@@ -54,7 +58,7 @@ If upgrading from a firmware below **V2_02_00** but greater than or on **V2_01_0
 **IMPORTANT NOTE:** From the store page
 > Only update your Ver1 Joey Jr on a WINXP/7 USB2.0 machine (Real or VM) - Other machines will work but run the risk of bricking and your joey will need to be returned for reflashing - or you can manually reflash with a STLINK programmer) There is no risk of bricking from V2 firmware onwards., then you will be able to update to any newer version.
 
-1. Download latest archive from the bottom of the store page [here](https://bennvenn.myshopify.com/collections/game-cart-to-pc-interface/products/usb-gb-c-cart-dumper-the-joey-jr) - _at the time of writing that is V2_02_02_
+1. Download latest archive from the bottom of the store page [here](https://bennvenn.myshopify.com/collections/game-cart-to-pc-interface/products/usb-gb-c-cart-dumper-the-joey-jr) - _at the time of writing that is V2_02_03_
 2. Extract to a directory on your local machine
 3. Copy the files into the root directory of the Joey Jr
 The Joey Jr will disconnect and reconnect, if it doesn't reconnect after around 30 seconds disconnect and reconnect manually
