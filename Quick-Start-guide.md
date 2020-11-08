@@ -54,7 +54,7 @@ You can check in [DEBUG.TXT](https://github.com/spiritek/JoeyJrDocumentation/wik
 
 If upgrading the firmware from **1.X** you will need to use the **V2_01_04** first
 
-If upgrading from a firmware below **V2_02_00** but greater than or on **V2_01_04** you need to install it first, then you can install a firmware greater than **V2_02_00**
+If upgrading from a firmware below **V2_02_00** but greater than or on **V2_01_04** you need to install **V2_02_00** first, then you can install a firmware greater than **V2_02_00**
 
 **IMPORTANT NOTE:** From the store page
 > Only update your Ver1 Joey Jr on a WINXP/7 USB2.0 machine (Real or VM) - Other machines will work but run the risk of bricking and your joey will need to be returned for reflashing - or you can manually reflash with a STLINK programmer) There is no risk of bricking from V2 firmware onwards., then you will be able to update to any newer version.
