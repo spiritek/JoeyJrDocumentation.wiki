@@ -33,6 +33,8 @@ _FLASHTBL.RAW_ - Not present after firmware V2_02_00
 
 [MODE.TXT](https://github.com/spiritek/JoeyJrDocumentation/wiki/MODE.TXT)
 
+MODE!.TXT (Only displayed if the Joey detects a checksum error, clean the cartridge connector and make sure it is inserted correctly)
+
 [ROMLIST.RAW](https://github.com/spiritek/JoeyJrDocumentation/wiki/ROMLIST.RAW)
 
 And depending on the type of cart a *.GBA or GBC, a .SAV file (one or possibly all types of save files if the cartridge is not in the ROMLIST), and possibly an .RTC file if the cart has that functionality
