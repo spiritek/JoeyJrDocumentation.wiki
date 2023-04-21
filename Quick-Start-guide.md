@@ -74,4 +74,4 @@ For versions before V2_02_15
 3. Copy the files into the root directory of the Joey Jr
 The Joey Jr will disconnect and reconnect, if it doesn't reconnect after around 30 seconds disconnect and reconnect manually
 
-To be able to write to the MBC3000 cart you will need to use the firmware [here](https://cdn.shopify.com/s/files/1/0804/0095/files/MBC3000_firmware_for_JoeyJr.zip?v=1670800219) from the [MBC3000 store page](https://bennvenn.myshopify.com/products/mbc3000-rtc-gbc-cart-v4)
+**IMPORTANT NOTE:** To be able to write to the MBC3000 cart you will need to use the firmware [here](https://cdn.shopify.com/s/files/1/0804/0095/files/MBC3000_firmware_for_JoeyJr.zip?v=1670800219) from the [MBC3000 store page](https://bennvenn.myshopify.com/products/mbc3000-rtc-gbc-cart-v4)
