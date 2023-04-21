@@ -12,3 +12,7 @@ Support the following commands in the first line of the file, saving this file w
     NPC - Nintendo Power Cart
     FCEx - GBC Full Chip Erase x=0 or 1         
     UPDATE - Set to this mode before updating the firmware after V2_02_15
+    
+    Below are only for MBC3000
+    FCE0 - To erase the MBC3000 before using the below to write a new ROM
+    !V5PWMCZ0E99W05** - To write a new ROM to MBC3000
